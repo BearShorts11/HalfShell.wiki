@@ -7,6 +7,7 @@ The Shell Selection wheel is a pop-up menu that allows the user to deliberately 
 The menu can be accessed by holding down [TAB] and will disappear after [TAB] is released.
 
 <img width="479" height="440" alt="image" src="https://github.com/user-attachments/assets/9a922fdc-527e-40d7-95fe-ea045d1fe31d" />
+
 Early Iteration 1
 
 ## Essential Scripting
