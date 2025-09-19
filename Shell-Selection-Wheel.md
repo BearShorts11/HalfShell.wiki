@@ -1,0 +1,25 @@
+# Overview
+### Last updated 9/19/2025
+The Shell Selection wheel is a pop-up menu that allows the user to deliberately choose what shells they want to load into the shotgun tube. The Shell Selection Wheel disables camera movement, activates the cursor, and slows real-time to a fraction of its normal value. There are several buttons around the wheel. Selecting one button will load the shell into the "queue". Hovering over a button will highlight it and present the corresponding Shell Name in the center of the wheel.
+
+The menu can be accessed by holding down [TAB] and will disappear after [TAB] is released.
+
+<img width="1362" height="838" alt="image" src="https://github.com/user-attachments/assets/167f55e1-6f73-4f0c-8f2a-b5efa35fd8c7" />
+Early Iteration 1
+
+## Essential Scripting
+1. In the canvas for each Scene, the individual buttons must be set to trigger **OnClick()**, grabbing the **Player Object** from the scene and calling the respective Shell Loading Method (e.g. **"AddBuckshot()"** for the Buckshot Button")
+
+<img width="253" height="254" alt="image" src="https://github.com/user-attachments/assets/38aebd42-974f-4acf-894f-cbd302b7f2c2" /> <img width="387" height="146" alt="image" src="https://github.com/user-attachments/assets/773f788f-4034-4bcb-9766-5a02c6543651" /> 
+
+2. Both the **Shell Selection Wheel** and the individual **Shell Buttons** require an animator and their respective scripts to work. Each Shell Button requires an **Event Trigger** component that is linked to the animator.
+
+3. Animation times and speed must be set by directly modifying the various animations.
+
+4.**ALL ANIMATOR COMPONENTS MUST BE SET TO "UNSCALED TIME"**. This is so the UI is not affected by the time dilation and will always run at normal speed.
+
+5. In each Shell Button, set the "Item Text" field to be the central text inside the Shell Selection Menu.
+
+
+
+
