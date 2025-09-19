@@ -3,13 +3,13 @@ This is the page for all things UI: scripts, aesthetics, animations, etc.
 # Shell Selection Menu
 _Last updated 9/19/2025_
 
-The Shell Selection wheel is a pop-up menu that allows the user to deliberately choose what shells they want to load into the shotgun tube. The Shell Selection Wheel disables camera movement, activates the cursor, and slows real-time to a fraction of its normal value. There are several buttons around the wheel. Selecting one button will load
-***
- the shell into the "queue". Hovering over a button will highlight it and present the corresponding Shell Name in the center of the wheel.
+The Shell Selection wheel is a pop-up menu that allows the user to deliberately choose what shells they want to load into the shotgun tube. The Shell Selection Wheel disables camera movement, activates the cursor, and slows real-time to a fraction of its normal value. There are several buttons around the wheel. Selecting one button will load the shell into the "queue". Hovering over a button will highlight it and present the corresponding Shell Name in the center of the wheel.
 
 The menu can be accessed by holding down [TAB] and will disappear after [TAB] is released.
 
 <img width="479" height="440" alt="image" src="https://github.com/user-attachments/assets/9a922fdc-527e-40d7-95fe-ea045d1fe31d" />
+
+***
 
 Early Iteration 1
 
