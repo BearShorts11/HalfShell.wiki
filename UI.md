@@ -9,9 +9,9 @@ The menu can be accessed by holding down [TAB] and will disappear after [TAB] is
 
 <img width="479" height="440" alt="image" src="https://github.com/user-attachments/assets/9a922fdc-527e-40d7-95fe-ea045d1fe31d" />
 
-***
-
 Early Iteration 1
+
+***
 
 ## Essential Scripting
 1. In the canvas for each Scene, the individual buttons must be set to trigger **OnClick()**, grabbing the **Player Object** from the scene and calling the respective Shell Loading Method (e.g. **"AddBuckshot()"** for the Buckshot Button")
