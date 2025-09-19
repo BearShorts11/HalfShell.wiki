@@ -21,11 +21,13 @@ Early Iteration 1
 
 4. **ALL ANIMATOR COMPONENTS MUST BE SET TO "UNSCALED TIME"**. This is so the UI is not affected by the time dilation and will always run at normal speed.
 
+<img width="433" height="196" alt="image" src="https://github.com/user-attachments/assets/ab7753aa-aa92-45d5-821b-0793846eb34f" />
+
 5. In each Shell Button, set the "Item Text" field to be the central text inside the Shell Selection Menu.
 
 <img width="399" height="66" alt="image" src="https://github.com/user-attachments/assets/476532a8-3cff-4db7-bfd9-35245c1f8e82" /> 
 <img width="281" height="69" alt="image" src="https://github.com/user-attachments/assets/f7de7801-bd95-4cf3-8c37-15832749e520" />
 
+6. The **Time Dilation** values and methods are not located within the UI scripts. They are located within the **Player Behavior** script and are linked to the **Update()** method, which constantly checks if the player is pressing the input key ([TAB]). The value can be tweaked in-editor under **"Slowed Time"** within the **Player** object.
 
-
-
+<img width="417" height="79" alt="image" src="https://github.com/user-attachments/assets/b2a0fb4a-209a-46c5-8b83-046e7403dc67" />
