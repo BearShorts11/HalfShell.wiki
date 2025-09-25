@@ -34,3 +34,7 @@ Early Iteration 1
 6. The **Time Dilation** values and methods are not located within the UI scripts. They are located within the **Player Behavior** script and are linked to the **Update()** method, which constantly checks if the player is pressing the input key ([TAB]). The value can be tweaked in-editor under **"Slowed Time"** within the **Player** object.
 
 <img width="417" height="79" alt="image" src="https://github.com/user-attachments/assets/b2a0fb4a-209a-46c5-8b83-046e7403dc67" />
+
+***
+
+# Player Shooting & UI Components
