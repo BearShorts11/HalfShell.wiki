@@ -42,6 +42,6 @@ Early Iteration 1
 
 <img width="1479" height="500" alt="image" src="https://github.com/user-attachments/assets/09587d8e-c1c9-420a-8330-27157591f506" />
 
-<img width="1919" height="650" alt="image" src="https://github.com/user-attachments/assets/ea79e1c0-eac8-4610-87b9-c15d068db9cb" />
+<img width="1919" height="550" alt="image" src="https://github.com/user-attachments/assets/ea79e1c0-eac8-4610-87b9-c15d068db9cb" />
 
 
