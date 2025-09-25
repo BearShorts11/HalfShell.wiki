@@ -44,6 +44,10 @@ The PlayerShooting.cs script has several Serialized Fields which are used to cha
 
 <img width="1479" height="500" alt="image" src="https://github.com/user-attachments/assets/09587d8e-c1c9-420a-8330-27157591f506" />
 
+1. Crosshairs are in the middle of the screen. Only one crosshair should be active at a time. The default active crosshair is the Single Shot Crosshair due to it's small size.
+
 <img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/ea79e1c0-eac8-4610-87b9-c15d068db9cb" />
 
+2. MagazineUI displays what shells are in the chamber. All shells are children of the MagazineUI component. **All shells should be set as not active by default.** Shell display is controlled by the PlayerShooting script. The MagazineUI component pairs with the Magazine UI field in the PlayerShooting script.
 
+3. ChamberUI displays what shell is currently in the chamber. Like MagazineUI, updates to Chamber UI are via the PlayerShooting script. Chamber Shell is a child of ChamberUI and corresponds to the Chamber Shell field in the PlayerShooting script. 
