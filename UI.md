@@ -38,4 +38,5 @@ Early Iteration 1
 ***
 
 # Player Shooting & UI Components
-<img width="454" height="279" alt="image" src="https://github.com/user-attachments/assets/8da1f59e-dcee-493b-b329-14d021701d36" />
+<img width="455" height="279" alt="image" src="https://github.com/user-attachments/assets/ccd9e17f-193f-41c8-a8d1-3c63a6236fef" />
+
