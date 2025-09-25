@@ -39,9 +39,10 @@ Early Iteration 1
 
 # Player Shooting & UI Components
 <img width="455" height="279" alt="image" src="https://github.com/user-attachments/assets/ccd9e17f-193f-41c8-a8d1-3c63a6236fef" />
+The PlayerShooting.cs script has several Serialized Fields which are used to change & update UI components. Most components are named to be easily understood. For example, the fields **Single Shot Crosshair** and **Multi Shot Crosshair** are named the same as their UI counterparts. All UI can be found under the Canvas component in the Hierarchy. Components are shown below: 
 
 <img width="1479" height="500" alt="image" src="https://github.com/user-attachments/assets/09587d8e-c1c9-420a-8330-27157591f506" />
 
-<img width="1919" height="550" alt="image" src="https://github.com/user-attachments/assets/ea79e1c0-eac8-4610-87b9-c15d068db9cb" />
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/ea79e1c0-eac8-4610-87b9-c15d068db9cb" />
 
 
