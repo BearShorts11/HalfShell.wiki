@@ -50,4 +50,4 @@ The PlayerShooting.cs script has several Serialized Fields which are used to cha
 
 2. MagazineUI displays what shells are in the chamber. All shells are children of the MagazineUI component. **All shells should be set as not active by default.** Shell display is controlled by the PlayerShooting script. The MagazineUI component pairs with the Magazine UI field in the PlayerShooting script.
 
-3. ChamberUI displays what shell is currently in the chamber. Like MagazineUI, updates to Chamber UI are via the PlayerShooting script. Chamber Shell is a child of ChamberUI and corresponds to the Chamber Shell field in the PlayerShooting script. 
+3. ChamberUI displays what shell is currently in the chamber. Like MagazineUI, updates to Chamber UI are via the PlayerShooting script. The ChamberUI component pairs with the Chamber UI field in the PlayerShooting script.  
