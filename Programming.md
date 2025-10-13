@@ -6,7 +6,7 @@ Any tricky code explain here. **This does not replace commenting your code.**
 
 ### Animation Event Handler (WIP)
 
-This is a script component that you can attach to game objects that have an animator component that has animations with events that call a method at a specific animation frame/time.
+This is a script component that you can attach to game objects that have an animator component using animations with events that call a method at a specific animation frame/time.
 
 It can:
 * Play Sounds
