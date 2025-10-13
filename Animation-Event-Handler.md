@@ -10,6 +10,7 @@ It can:
 It plays a one shot sound attached to the game object that has this component.
 ## Path
 This utilizes FMOD's functions, to get a path to the sound event you want, you open up the FMOD Event browser from the FMOD menu bar located between Jobs and Services
+
 <img width="335" height="109" alt="A screenshot of the Unity Editor showing the dropdown context menu leading to the event browser" src="https://github.com/user-attachments/assets/65b98dd0-1c4e-41ce-ae86-b6ee85e2a09c" />
 
 # Spawning Particles (WIP)
