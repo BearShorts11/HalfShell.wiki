@@ -2,6 +2,18 @@ Any tricky code explain here. **This does not replace commenting your code.**
 
 <details>
 
+<summary> Notes & Reminders </summary>
+Notes & Reminders:
+* Separate functionality: only code that relates to a script should go in that script. Ex. enemy behavior code should not go in a game manager script
+<details>
+
+
+# Using Enemy Prefabs (WIP)
+
+## Setting Patrol Points
+
+<details>
+
 <summary> Animation Event Handler </summary>
 
 # Animation Event Handler (WIP)
