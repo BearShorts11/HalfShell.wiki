@@ -14,6 +14,14 @@ Notes & Reminders:
 
 ## Setting Patrol Points
 
+<img width="1919" height="831" alt="image" src="https://github.com/user-attachments/assets/79c94892-a514-4522-96bb-84a3e1b0d606" />
+
+Swarmer/Melee enemies can have list of waypoints or patrol points so they will move around & appear lively when not chasing the player.
+
+### To Use:
+* 
+
+
 <details>
 
 <summary> Animation Event Handler </summary>
