@@ -26,6 +26,8 @@ Enemies will loop through the list, traversing to each point, then starting at t
 
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/32f46e01-1d6f-4290-a0c2-8c46472dd388" />
 Figure 2
+<br>
+<br>
 
 <img width="1063" height="557" alt="image" src="https://github.com/user-attachments/assets/e12a7722-7970-44eb-a690-477364be1bc9" />
 Figure 3
