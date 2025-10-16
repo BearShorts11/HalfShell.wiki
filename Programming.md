@@ -13,19 +13,22 @@ Notes & Reminders:
 # Using Enemy Prefabs (WIP)
 
 ## Setting Patrol Points
+Swarmer/Melee enemies can have list of waypoints or patrol points so they will move around & appear lively when not chasing the player.
 
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/79c94892-a514-4522-96bb-84a3e1b0d606" />
 Figure 1
 
-Swarmer/Melee enemies can have list of waypoints or patrol points so they will move around & appear lively when not chasing the player.
-
 ### To Use:
-* Create an empty GameObject. You can change the icon in the top left corner of the Inspector next the the object name so you can see it in world space with Gizmos on. (See Figure 2)
-* 
+1. Create an empty GameObject. You can change the icon in the top left corner of the Inspector next the the object name so you can see it in world space with Gizmos on. (See Figure 2)
+2. Add the empty game objects to the enemy's list **in the order you want the enemy to traverse them in** as seen in Figure 1
 
+Enemies will loop through the list, traversing to each point, then starting at the top of the list once it has reached the end. An example of this loop can been seen in Figure 3
 
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/32f46e01-1d6f-4290-a0c2-8c46472dd388" />
 Figure 2
+
+<img width="1063" height="557" alt="image" src="https://github.com/user-attachments/assets/e12a7722-7970-44eb-a690-477364be1bc9" />
+Figure 3
 <br>
 <br>
 
