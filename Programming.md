@@ -18,7 +18,7 @@ Swarmer/Melee enemies can have list of waypoints or patrol points so they will m
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/79c94892-a514-4522-96bb-84a3e1b0d606" />
 Figure 1
 
-### To Use:
+**To Use:**
 1. Create an empty GameObject. You can change the icon in the top left corner of the Inspector next the the object name so you can see it in world space with Gizmos on. (See Figure 2)
 2. Add the empty game objects to the enemy's list **in the order you want the enemy to traverse them in** as seen in Figure 1
 
@@ -33,6 +33,12 @@ Figure 2
 Figure 3
 
 ## Ranged Enemies
+
+<img width="1921" height="400" alt="image" src="https://github.com/user-attachments/assets/f3821c89-804c-4a3a-8bab-5225c739a0aa" />
+
+
+<br>
+<br>
 
 <details>
 
