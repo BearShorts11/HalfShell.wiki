@@ -15,16 +15,17 @@ Notes & Reminders:
 ## Setting Patrol Points
 
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/79c94892-a514-4522-96bb-84a3e1b0d606" />
+Figure 1
 
 Swarmer/Melee enemies can have list of waypoints or patrol points so they will move around & appear lively when not chasing the player.
 
 ### To Use:
-* Create an empty GameObject. You can change the icon in the top left corner of the Inspector next the the object name so you can see it in world space with Gizmos on. (See Figure 1)
+* Create an empty GameObject. You can change the icon in the top left corner of the Inspector next the the object name so you can see it in world space with Gizmos on. (See Figure 2)
 * 
 
 
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/32f46e01-1d6f-4290-a0c2-8c46472dd388" />
-Figure 1
+Figure 2
 <br>
 <br>
 
