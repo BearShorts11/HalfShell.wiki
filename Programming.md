@@ -31,8 +31,8 @@ Figure 2
 
 <img width="1063" height="557" alt="image" src="https://github.com/user-attachments/assets/e12a7722-7970-44eb-a690-477364be1bc9" />
 Figure 3
-<br>
-<br>
+
+## Ranged Enemies
 
 <details>
 
