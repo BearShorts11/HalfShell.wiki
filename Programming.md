@@ -6,6 +6,7 @@ Any tricky code explain here. **This does not replace commenting your code.**
 Notes & Reminders:
 
 * Separate functionality: only code that relates to a script should go in that script. Ex. enemy behavior code should not go in a game manager script
+* Use summary on custom functions if it's confusing (/// to generate a summary) to explain what the function does or what parameters it needs
 
 </details>
 
