@@ -25,6 +25,8 @@ Figure 1
 
 Enemies will loop through the list, traversing to each point, then starting at the top of the list once it has reached the end. An example of this loop can been seen in Figure 3
 
+**IMPORTANT NOTE:** If you do not fill up all spaces of a list with a waypoint, it will throw an error. I have added a Debug.Log() error check right before it would hit that error, so check the Console as it will tell you exactly what's wrong. 
+
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/32f46e01-1d6f-4290-a0c2-8c46472dd388" />
 Figure 2
 <br>
