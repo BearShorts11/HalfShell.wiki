@@ -41,6 +41,8 @@ Figure 3
 
 Ranged enemies have 2 important variables: **Bullet prefab**, which is given the **EnemyBullet** prefab as shown, and **Fire Rate**. How often the enemy fires is determined by 1 / FireRate. Therefore a fire rate of 0.5 actually means the enemy shoots every 2 seconds. This can be adjusted by whatever feels right, just make sure you know decimal division! <sub>(hint, you can work backwards. Aka if you want it to fire every 5 seconds, divide 1 by 5 and the result is what you put in Fire Rate)<sub>
 
+Shooting Points for ranged enemies work exactly the same as Waypoints for melee enemies when assigning them. However the behavior is different. A ranged enemy will go to the closest shooting point & shoot at the player. If the player gets too close, the enemy will find a new shooting point to shoot from in the list, currently randomly. 
+
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/d98172bd-126d-41da-b7af-d2f48e5ecbe6" />
 How fast the bullets go is determined by the **speed** variable in the EnemyBullet prefab. This can be adjusted to whatever feels right. 
 
