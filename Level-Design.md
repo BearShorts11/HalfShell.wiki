@@ -49,6 +49,7 @@ This is the page for all things level design: philosophy, inspiration, theme, to
 
 <details>
 <summary> Using Enemy Prefabs </summary>
+
 # Using Enemy Prefabs (WIP)
 
 ## Setting Patrol Points
