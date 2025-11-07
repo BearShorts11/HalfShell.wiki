@@ -47,7 +47,8 @@ This is the page for all things level design: philosophy, inspiration, theme, to
    </details>
 </details>
 
-
+<details>
+<summary> Using Enemy Prefabs </summary>
 # Using Enemy Prefabs (WIP)
 
 ## Setting Patrol Points
@@ -83,6 +84,4 @@ Shooting Points for ranged enemies work exactly the same as Waypoints for melee 
 <img width="1919" height="400" alt="image" src="https://github.com/user-attachments/assets/d98172bd-126d-41da-b7af-d2f48e5ecbe6" />
 How fast the bullets go is determined by the **speed** variable in the EnemyBullet prefab. This can be adjusted to whatever feels right. 
 
-
-<br>
-<br>
+</details>
